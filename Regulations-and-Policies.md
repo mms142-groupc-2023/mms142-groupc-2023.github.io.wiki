@@ -1,3 +1,5 @@
+![](https://mms142-groupc-2023.github.io/Images/topic1-content.jpg)
+
 1. The Role of Government Regulations in Promoting Renewable Energy Adoption
 
 

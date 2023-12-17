@@ -1,5 +1,4 @@
-
-![Energy Sector](https://github.com/mms142-groupc-2023/mms142-groupc-2023.github.io/assets/152868785/863bd4fd-71b6-460c-a50d-831d9320859c)
+![topic1-content](https://github.com/mms142-groupc-2023/mms142-groupc-2023.github.io/assets/152868785/978b4417-bff3-449e-8120-3c355da48e53)
 
 Often known as clean energy, renewable energy originates from naturally occurring processes or sources that are continuously renewed (Shinn, 2022). Examples of renewable energy are sunlight, wind, marine, geothermal heat, and various forms of biomass (PennState Extention, 2023). Their diversity, abundance, and global use set them apart from fossil fuels, but perhaps most importantly, they do not emit any greenhouse gases or other pollutants that contribute to climate change (Acciona, n.d.). The development of renewable energy systems will enable the resolution of many of the current most pressing issues, such as enhancing the economy and reliability of the energy supply, addressing issues with local water and energy supplies, raising the living standard and employment of the local populace, ensuring sustainable development of remote areas in the desert and mountains, and putting national obligations regarding environmental protection into practice (Zakhidov, 2008).
 
